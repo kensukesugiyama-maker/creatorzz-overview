@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CREATOR'ZZ 事業概要 — 新しく加わるスタッフへ</title>
+<style>
+  :root {
+    --bg: #faf9f5;
+    --card: #ffffff;
+    --text: #1f2933;
+    --muted: #5c6773;
+    --accent: #d4263a;
+    --accent-soft: #fbe9eb;
+    --border: #e5e2da;
+    --table-head: #f3f0e8;
+    --sub: #faf6ec;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+  }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 48px 32px 96px; }
+  header.hero {
+    background: linear-gradient(135deg, #0f0f10 0%, #3a1f23 100%);
+    color: #fff;
+    padding: 64px 36px;
+    border-radius: 18px;
+    margin-bottom: 48px;
+  }
+  header.hero .eyebrow { color: #f1b8be; font-size: 13px; letter-spacing: 0.18em; margin-bottom: 12px; }
+  header.hero h1 { font-size: 34px; margin: 0 0 16px; line-height: 1.4; }
+  header.hero .sub { color: #f4d8dc; font-size: 16px; line-height: 1.7; }
+  header.hero .meta { margin-top: 28px; font-size: 13px; color: #c9b9bc; }
+  h2 {
+    font-size: 23px;
+    margin: 56px 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--accent);
+    letter-spacing: 0.02em;
+  }
+  h2 .num { color: var(--accent); font-weight: 800; margin-right: 12px; font-size: 18px; letter-spacing: 0.1em; }
+  h3 {
+    font-size: 17px;
+    margin: 30px 0 10px;
+    color: #2d3748;
+    border-left: 3px solid var(--accent);
+    padding-left: 10px;
+  }
+  p { margin: 10px 0 16px; }
+  ul, ol { padding-left: 22px; margin: 8px 0 16px; }
+  li { margin-bottom: 6px; }
+  strong { color: #111; }
+  .lead { font-size: 17px; color: #2d3748; margin: 10px 0 24px; line-height: 1.9; }
+  .quote {
+    font-size: 18px;
+    color: #2d3748;
+    line-height: 1.85;
+    font-weight: 500;
+    padding: 18px 22px;
+    background: var(--sub);
+    border-radius: 10px;
+    border-left: 4px solid var(--accent);
+    margin: 16px 0;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px 30px;
+    margin: 18px 0;
+  }
+  .card.accent { border-left: 4px solid var(--accent); }
+  .vision {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 999px;
+    margin: 12px 0;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+  }
+  .keypoints {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+  }
+  .keypoint {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .keypoint .label { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: 0.1em; margin-bottom: 4px; }
+  .keypoint .val { font-size: 15px; color: #1f2933; font-weight: 600; }
+  .ab {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    gap: 14px;
+    align-items: stretch;
+    margin: 20px 0;
+  }
+  .ab .box {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 22px;
+  }
+  .ab .box.b { border-left: 4px solid var(--accent); }
+  .ab .arrow {
+    display: flex; align-items: center; justify-content: center;
+    color: var(--accent); font-size: 30px; font-weight: 700;
+  }
+  .ab .box h4 { margin: 0 0 8px; font-size: 13px; color: var(--accent); letter-spacing: 0.1em; }
+  .ab .box .desc { font-size: 14px; color: #2d3748; line-height: 1.7; }
+  .backbones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 18px 0;
+  }
+  .backbone {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 22px;
+  }
+  .backbone .tag {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    letter-spacing: 0.08em;
+  }
+  .backbone h4 { margin: 0 0 8px; font-size: 16px; }
+  .backbone p { margin: 0; font-size: 14px; color: #2d3748; line-height: 1.7; }
+  .persona {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin: 14px 0;
+  }
+  .persona .tag {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  .persona h4 { margin: 0 0 12px; font-size: 16px; }
+  .persona dl {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 8px 14px;
+    margin: 0;
+    font-size: 14px;
+  }
+  .persona dt { color: var(--muted); font-weight: 600; }
+  .persona dd { margin: 0; color: #2d3748; }
+  .phase {
+    display: flex;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+  }
+  .phase .ph-num {
+    background: linear-gradient(135deg, #1a1a1a 0%, #3a1f23 100%);
+    color: #fff;
+    font-weight: 700;
+    padding: 18px 14px;
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .phase .ph-num .p { font-size: 11px; opacity: 0.7; letter-spacing: 0.1em; }
+  .phase .ph-num .n { font-size: 22px; }
+  .phase .ph-body { padding: 16px 22px; flex: 1; }
+  .phase .ph-body h4 { margin: 0 0 6px; font-size: 15px; color: var(--accent); }
+  .phase .ph-body p { margin: 0; font-size: 14px; color: #2d3748; line-height: 1.65; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 22px;
+    font-size: 14px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  th, td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { background: var(--table-head); font-weight: 700; font-size: 13px; color: #3a3a3a; }
+  tr:last-child td { border-bottom: none; }
+  .roles th:first-child, .roles td:first-child { white-space: nowrap; }
+  .journey {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 24px;
+    margin: 16px 0;
+  }
+  .journey ol { counter-reset: step; list-style: none; padding-left: 0; margin: 0; }
+  .journey ol li {
+    counter-increment: step;
+    position: relative;
+    padding: 10px 0 10px 44px;
+    border-bottom: 1px dashed var(--border);
+    font-size: 14px;
+  }
+  .journey ol li:last-child { border-bottom: none; }
+  .journey ol li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 28px; height: 28px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 28px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .journey ol li .who { color: var(--accent); font-weight: 700; font-size: 12px; margin-right: 8px; }
+  .promise-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+  .promise { background: #f0f9f4; border-left: 4px solid #2f855a; border-radius: 8px; padding: 14px 18px; }
+  .promise h4 { margin: 0 0 8px; color: #2f855a; font-size: 14px; }
+  .nopromise { background: #fdf2f2; border-left: 4px solid #c53030; border-radius: 8px; padding: 14px 18px; }
+  .nopromise h4 { margin: 0 0 8px; color: #c53030; font-size: 14px; }
+  .promise ul, .nopromise ul { margin: 0; padding-left: 18px; font-size: 13.5px; }
+  .vs {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 26px;
+    margin: 16px 0;
+  }
+  .vs .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 14px;
+  }
+  .vs .row:last-child { border-bottom: none; }
+  .vs .row .l { color: var(--muted); text-decoration: line-through; }
+  .vs .row .r { color: #2d3748; font-weight: 600; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 72px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 24px 16px 64px; }
+    header.hero { padding: 40px 22px; }
+    header.hero h1 { font-size: 24px; }
+    h2 { font-size: 19px; }
+    .ab, .backbones, .promise-grid, .vs .row { grid-template-columns: 1fr; }
+    .ab .arrow { transform: rotate(90deg); }
+  }
+  @media print {
+    body { background: #fff; }
+    .wrap { padding: 0; max-width: none; }
+    header.hero { background: #1a1a1a !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">ONBOARDING / BUSINESS OVERVIEW</div>
+  <h1>CREATOR'ZZ 事業概要<br>— 新しく加わるスタッフへ</h1>
+  <div class="sub">どんな講座で、誰のためにあって、何を約束していて、誰がどんな役割を担っているのか。<br>まず全体像をここで掴んでください。</div>
+  <div class="meta">最終更新：2026-05-27</div>
+</header>
+
+<!-- 1 -->
+<h2><span class="num">01</span>CREATOR'ZZ とは</h2>
+
+<div class="quote">
+  AIを活用した動画制作を、<strong>「行動を変える映像」を設計できるレベル</strong>まで体系的に教える、<strong>AI時代の動画マーケ・スクール</strong>。
+</div>
+
+<p class="lead">
+  CREATOR'ZZ は、<strong>「いい映像が作れる ＝ 稼げる」を否定する</strong>ところから始まります。ツールがどれだけ進化しても陳腐化しない<strong>普遍領域（思考力・構成力・目利き・クライアントワーク）</strong>を背骨に置き、AIを<strong>"使う側"を超えて、マーケを理解してAIに正確に意図したものを作らせる側</strong>を育てる育成プログラムです。
+</p>
+
+<div class="vision">VISION：このセカイに希望を創る</div>
+
+<h3>キーファクト</h3>
+<div class="keypoints">
+  <div class="keypoint"><div class="label">対象</div><div class="val">編集経験あり／AI動画は未経験</div></div>
+  <div class="keypoint"><div class="label">構成</div><div class="val">Phase 0〜6（全76項目）</div></div>
+  <div class="keypoint"><div class="label">形式</div><div class="val">オンライン完結</div></div>
+  <div class="keypoint"><div class="label">監修</div><div class="val">Contorno（現役プロ）</div></div>
+  <div class="keypoint"><div class="label">入学式</div><div class="val">毎週 月曜</div></div>
+  <div class="keypoint"><div class="label">保証</div><div class="val">全額返金保証あり</div></div>
+</div>
+
+<!-- 2 -->
+<h2><span class="num">02</span>このスクールが約束すること（A → B）</h2>
+
+<div class="ab">
+  <div class="box">
+    <h4>CURRENT — A</h4>
+    <div class="desc">
+      <strong>動画編集ソフトを触ったことがある</strong>／編集自体に挑戦したことはある。<br>
+      ただし<strong>AI動画ツールは未経験</strong>。完全初心者ではない。
+    </div>
+  </div>
+  <div class="arrow">→</div>
+  <div class="box b">
+    <h4>GOAL — B</h4>
+    <div class="desc">
+      目標収入の達成に最低限必要な<strong>3スキル</strong>（クライアントワーク／AI映像制作／SNSショート編集）を、<strong>実戦で使えるレベルで保有している状態</strong>。
+    </div>
+  </div>
+</div>
+
+<div class="card accent">
+  <strong>ゴール人材像：</strong>「AI時代の動画マーケ」ができる動画クリエイター ＝ AIを"使う側"を超えて、マーケを理解して <strong>AIに正確に意図したものを作らせる側</strong>。
+</div>
+
+<p style="font-size:13.5px;color:var(--muted);">
+  ※ <strong>「収入額」は約束しない</strong>。約束するのは「稼ぐために絶対必要なスキルとレベルを身につけた状態」まで。
+</p>
+
+<!-- 3 -->
+<h2><span class="num">03</span>コンセプト ― 根底にある思想</h2>
+
+<p>カリキュラムの全判断はこの思想が土台です。ここがズレると制作物がブレます。</p>
+
+<div class="vs">
+  <div class="row">
+    <div class="l">いい映像 ＝ 稼げる</div>
+    <div class="r">いい映像 ＝ <strong>視聴者の行動を変える映像</strong></div>
+  </div>
+  <div class="row">
+    <div class="l">綺麗に作れたら売れる</div>
+    <div class="r">コピー（訴求軸）の映像化ができれば売れる</div>
+  </div>
+  <div class="row">
+    <div class="l">最新ツール・最新エフェクトが武器</div>
+    <div class="r"><strong>ツールの陳腐化に晒されない</strong>普遍領域（思考・型・目利き）が武器</div>
+  </div>
+  <div class="row">
+    <div class="l">クリエイター ＝ 作れる人</div>
+    <div class="r">クリエイター ＝ <strong>稼げる人</strong>（作る力 × マーケ力 × 握る力）</div>
+  </div>
+</div>
+
+<h3>なぜ「制作スキル」を主軸にしないのか</h3>
+<p>
+  ツールが進化すれば、誰でも一定クオリティの映像を作れるようになります。「綺麗に作る技術」を主軸にカリキュラムを組むと、<strong>ツール更新のたびに教材を作り直すループ</strong>に陥り、しかも生徒は X（SNS発信者）に最新情報で勝てません。
+  だからCREATOR'ZZは、<strong>AIが進化しても変わらない要素</strong>＝思考力／構成力／目利き／クライアントワークを背骨に据えています。最新の効果的な使い方は、別仕組み（週次ウェビナー・添削会・最新情報共有部屋）で継続供給します。
+</p>
+
+<h3>全期間を貫く「2本の背骨」</h3>
+<div class="backbones">
+  <div class="backbone">
+    <span class="tag">背骨 ①</span>
+    <h4>構成力 ＝ コピーの映像化</h4>
+    <p>
+      誰に・何を・どう伝え・どう動かすか。それを映像表現に翻訳する力。
+      冒頭3秒は「訴求そのもの」。映画でもショートでも考え方は同じ。
+    </p>
+  </div>
+  <div class="backbone">
+    <span class="tag">背骨 ②</span>
+    <h4>目利き ＝ 良い／悪いの判別</h4>
+    <p>
+      いい例の大量視聴で<strong>引き出し</strong>を作る（＝美味しいものを食べ続ける）。
+      悪い ＝ ストレスを与えるデザイン。型・テンプレ準拠で再現性を担保する。
+    </p>
+  </div>
+</div>
+
+<h3>最重要原則：再現性 ―「考えるな、これ通りにやれ」</h3>
+<div class="card accent">
+  CREATOR'ZZの競合優位は「内容」ではなく <strong>「再現性高く身につけさせる教え方」</strong> にある。
+  コピーや目利きの知識自体は世の中にある。差がつくのは、<strong>誰がやっても同じレベルで再現できる状態</strong>まで落とし込めるか。
+  個人のセンス・感性に依存させず、<strong>型・テンプレ・チェックリスト・採点ルーブリック</strong>に変換し、誰でも80点が出せる状態を作る。
+</div>
+
+<h3>もう1つの設計原則：アウトプット × フィードバックの量と質</h3>
+<p>
+  学習は「インプット中心」では設計しません。<strong>講義1つにつき必ず実践課題を1つ挟む</strong>。各フェーズの最後には、フェーズ全体を統合する最終アウトプット課題を必ず置きます。
+</p>
+
+<!-- 4 -->
+<h2><span class="num">04</span>ペルソナ ― どんな人が受講しているか</h2>
+
+<div class="persona">
+  <span class="tag">SEGMENT A</span>
+  <h4>編集経験はある／AI動画は未経験層</h4>
+  <dl>
+    <dt>属性</dt><dd>20〜45歳。動画編集ソフトに触れた経験あり。AIの進化に焦りを感じている。</dd>
+    <dt>悩み</dt><dd>編集はできるが「稼げる映像」と「自分が作れる映像」の差を埋められない。</dd>
+    <dt>ゴール</dt><dd>AI × マーケで、編集経験を「稼げる武器」に化けさせる。</dd>
+    <dt>刺さる訴求</dt><dd>「綺麗に作る技術ではなく、行動を変える映像を作る技術」。</dd>
+  </dl>
+</div>
+
+<div class="persona">
+  <span class="tag">SEGMENT B</span>
+  <h4>副業・単価アップ志向層</h4>
+  <dl>
+    <dt>属性</dt><dd>20〜50歳。既に別スキルあり（編集・デザイン・SNS運用等）。収入源を増やしたい。</dd>
+    <dt>悩み</dt><dd>動画の需要は感じているが、<strong>制作スキルと案件獲得の橋渡し</strong>がない。</dd>
+    <dt>ゴール</dt><dd>クライアントの要望を握り、形にし、納品まで通せる状態。</dd>
+    <dt>刺さる訴求</dt><dd>クライアントワーク × マーケ思考まで一気通貫で習得できる。</dd>
+  </dl>
+</div>
+
+<div class="persona">
+  <span class="tag">SEGMENT C</span>
+  <h4>クリエイティブ転向・ブランド重視層</h4>
+  <dl>
+    <dt>属性</dt><dd>SNS・映像に強い関心。講師の世界観・実績で意思決定する。</dd>
+    <dt>悩み</dt><dd>既存講座は「作り方」だけ。自分の世界観・引き出しが育たない。</dd>
+    <dt>ゴール</dt><dd>引き出しと目利きを身につけ、作品で語れるようになる。</dd>
+    <dt>刺さる訴求</dt><dd>現役プロによる目利き添削／良い例の大量視聴で引き出しを作る設計。</dd>
+  </dl>
+</div>
+
+<!-- 5 -->
+<h2><span class="num">05</span>カリキュラムの全体像（Phase 0 〜 6）</h2>
+
+<p>受講生は次の6フェーズを通って、設計図を描ける → 形にできる → 要件を握れる → 案件を回せる → 人を動かせる、と段階的に進みます。</p>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">0</div></div>
+  <div class="ph-body">
+    <h4>常識破壊と定義づけ</h4>
+    <p>「綺麗に作れれば稼げる」を否定し、CREATOR'ZZ流の<strong>「いい映像 ＝ 行動を変える映像」</strong>を定義し直す。なぜ稼ぐのかという未来の自分像も言語化させ、3ヶ月走り切る動機を作る。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">1</div></div>
+  <div class="ph-body">
+    <h4>マーケ思考・コピー（最初の約1ヶ月はAIに触らせない）</h4>
+    <p>到達点は「セールスレター／オプトインページが書ける状態」。USP・RTB・ベネフィット階段・3タイプの欲求段階・5段階の認知レベル・訴求軸の絞り込み・PASONA / QUEST・冒頭3秒10型・反論処理まで。<strong>設計図が描ける</strong>状態を作る。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">2</div></div>
+  <div class="ph-body">
+    <h4>SNSショート編集（最初の実践）</h4>
+    <p>既存の編集経験を活かし、<strong>設計図 → 実物</strong>の往復を高速で回す。フックの編集化／視聴維持率／テンポ・テロップ・感情一致を<strong>定量ルール化</strong>。最初の成功体験で完走率の土台を作る。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">3</div></div>
+  <div class="ph-body">
+    <h4>AI映像制作 ＋ 映像表現力</h4>
+    <p>「与えたい感情 → どう見せるか」の<strong>演出の文法</strong>（色・カット・カメラワーク・テンポ・音）をテンプレ化。シーン別プロンプト・言語化補助GPTで翻訳力を支援。生成はクレジット無駄打ちしない「最小単位のPDCA」で。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">4</div></div>
+  <div class="ph-body">
+    <h4>クライアントワーク（独自性の核）</h4>
+    <p>AI動画は作り直しコストが大きいので<strong>認識すり合わせが最重要</strong>。要件定義書（動画種類別）をゴールに置き、ヒアリング項目テンプレ・引き出す質問力・先回りの握りを訓練。<strong>疑似クライアントGPT</strong>でズレを自動採点しながら反復。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">5</div></div>
+  <div class="ph-body">
+    <h4>実戦（模擬案件で統合・卒業判定）</h4>
+    <p>模擬案件をヒアリング → 要件定義 → 制作 → 納品まで通す。卒業判定の物差しは<strong>「要件定義書と最終成果物のズレの小ささ」</strong>。クリアした生徒はBackstage経由の実案件への挑戦権を得る。</p>
+  </div>
+</div>
+
+<div class="phase">
+  <div class="ph-num"><div class="p">PHASE</div><div class="n">6</div></div>
+  <div class="ph-body">
+    <h4>ディレクション ＋ 組織作り（座学）</h4>
+    <p>「作る人」から「人を動かす人」へ立場を転換。組織の土台・文化・リーダー論／エラー撲滅の思想／指示の言語化／品質を戻す技術／人の育て方／組織作りテンプレ一式までを座学で配布する。</p>
+  </div>
+</div>
+
+<p style="font-size:13px;color:var(--muted);">※ 全6フェーズ・全76項目の通し版は別Notionで管理。期間割り・卒業判定の具体ルーブリックは詰め中。</p>
+
+<!-- 6 -->
+<h2><span class="num">06</span>受講生の体験フロー（契約 〜 卒業）</h2>
+
+<div class="journey">
+  <ol>
+    <li><span class="who">[営業]</span>個別面談 → 契約 → 決済</li>
+    <li><span class="who">[CS]</span>引き継ぎ確認 → 入会者限定LINEへ案内（当日中）</li>
+    <li><span class="who">[受講生]</span>ウェルカム・アンケート回答</li>
+    <li><span class="who">[CS]</span>アンケート確認 → 支払い確認 → 本部報告（2営業日以内）</li>
+    <li><span class="who">[運営]</span>クラス割当・担当マネージャー確定</li>
+    <li><span class="who">[担当マネ]</span>Discord 招待 → リードタイム中の案内</li>
+    <li><span class="who">[全体]</span><strong>Day1 入学式</strong>（毎週 月曜 夜・約1時間）</li>
+    <li><span class="who">[担当マネ]</span>Day2 LINE（お礼・アーカイブ共有）</li>
+    <li><span class="who">[受講生 × 講師]</span>Phase 0〜6 を進める／週2ウェビナー・週1添削会・クラス交流会</li>
+    <li><span class="who">[講師]</span>Phase 5 卒業判定 → 修了証発行 → Backstage 経由の実案件挑戦権</li>
+  </ol>
+</div>
+
+<p style="font-size:13.5px;">入学式は<strong>毎週 月曜</strong>。アンケート完了の締切は<strong>入学式の数日前まで</strong>です（営業が契約時に必ず伝達）。</p>
+
+<!-- 7 -->
+<h2><span class="num">07</span>誰がどんな役割を担っているか</h2>
+
+<table class="roles">
+  <thead><tr><th>ロール</th><th>担当範囲</th></tr></thead>
+  <tbody>
+    <tr><td><strong>運営（本部）</strong></td><td>最終意思決定、契約・料金・クレーム対応、講師アサイン、クラス割当</td></tr>
+    <tr><td><strong>営業</strong></td><td>面談 → 契約 → 決済。契約時に入会締切（5日前まで）を必ず伝える</td></tr>
+    <tr><td><strong>CS</strong></td><td>面談リマインド、引き継ぎ確認、支払い確認 → 本部報告、入会オンボーディング</td></tr>
+    <tr><td><strong>担当マネージャー</strong></td><td>クラス専任。入学〜卒業まで伴走。LINE・クラス交流会・進捗管理</td></tr>
+    <tr><td><strong>シフト中マネージャー</strong></td><td>シフト時間帯の<strong>全受講生</strong>の一次窓口。必要時にエスカレーション</td></tr>
+    <tr><td><strong>講師（現役プロ）</strong></td><td>週2ウェビナー／週1添削会／提出物の添削。<strong>マーケ × デザインの2軸</strong>でFB</td></tr>
+  </tbody>
+</table>
+
+<div class="card accent">
+  <strong>担当マネ と シフトマネ の違い（最重要）</strong><br>
+  <strong>担当マネ</strong>はそのクラスの<strong>専任</strong>で、継続的な伴走をする。<br>
+  <strong>シフトマネ</strong>は<strong>その日その時間</strong>の窓口で、汎用案内と一次受付が役割。<br>
+  兼務はあり得るが、役割の定義は別物。
+</div>
+
+<!-- 8 -->
+<h2><span class="num">08</span>サポート体制とコミュニティ</h2>
+
+<table>
+  <thead><tr><th>施策</th><th>内容</th></tr></thead>
+  <tbody>
+    <tr><td><strong>週2回のウェビナー</strong></td><td>普遍領域の講義に加え、<strong>陳腐化する「最新の効果的な使い方」を常に供給</strong>する</td></tr>
+    <tr><td><strong>週1回の添削会</strong></td><td>提出物を見ながら最新の制作手法もキャッチアップ</td></tr>
+    <tr><td><strong>提出物の添削</strong></td><td>マーケ × デザインの2軸でFB。普遍内容はAIで効率化、属人化させない</td></tr>
+    <tr><td><strong>模擬クライアント課題</strong></td><td>GPTsに顧客情報を仕込み、ヒアリング → 要件定義 → 制作 → ズレを自動採点</td></tr>
+    <tr><td><strong>コーチング</strong></td><td>「なぜ稼ぐのか＝未来の自分」を扱う。1対Nで実施可</td></tr>
+    <tr><td><strong>勉強会・コンペ</strong></td><td>1カット単位で言語化／上映会／コンテスト</td></tr>
+    <tr><td><strong>クラス制</strong></td><td>生徒同士で作品に意見を出し合う。形骸化させない伝え方を整備</td></tr>
+    <tr><td><strong>最新情報共有部屋</strong></td><td>Xに丸投げせず、最新ツール・作法の情報が貯まる場をスクール内に</td></tr>
+    <tr><td><strong>X発信義務化（条件付き）</strong></td><td>型・テンプレを通った良作のみ外に出す。UGCを生みながら満足度も上げる</td></tr>
+  </tbody>
+</table>
+
+<!-- 9 -->
+<h2><span class="num">09</span>やろうとしているイベント</h2>
+
+<p>カリキュラム本体に加えて、受講生の体験と集客の両輪でイベントを動かしていきます。</p>
+
+<table>
+  <thead><tr><th>イベント</th><th>頻度 / 対象</th><th>狙い</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>入学式（Day1）</strong></td>
+      <td>毎週 月曜 ／ 新規入会者</td>
+      <td>世界観・思想（いい映像の定義）の最初のインストール。完走率の土台。</td>
+    </tr>
+    <tr>
+      <td><strong>週1 クラス交流会</strong></td>
+      <td>週1・約30分 ／ 受講生</td>
+      <td>担当マネ主導。作品共有・進捗確認・孤立防止。</td>
+    </tr>
+    <tr>
+      <td><strong>週2 ウェビナー</strong></td>
+      <td>週2 ／ 受講生</td>
+      <td>普遍領域の講義 ＋ <strong>陳腐化する「最新の効果的な使い方」</strong>を常に供給。</td>
+    </tr>
+    <tr>
+      <td><strong>週1 添削会</strong></td>
+      <td>週1 ／ 受講生</td>
+      <td>提出物をライブで添削。最新の制作手法もここでキャッチアップ。</td>
+    </tr>
+    <tr>
+      <td><strong>クラス対抗コンペ・上映会</strong></td>
+      <td>月1（予定）／ 受講生</td>
+      <td>1カットずつ止めてデザインを言語化。コンテスト形式で目利きを鍛える。</td>
+    </tr>
+    <tr>
+      <td><strong>オフライン勉強会</strong></td>
+      <td>月1目安（検討中）／ 受講生</td>
+      <td>ベストはオフライン。1対Nのコーチング・コミュニティ形成。</td>
+    </tr>
+    <tr>
+      <td><strong>AI動画ツクロウヤ（ワークショップ）</strong></td>
+      <td>不定期 ／ 見込み顧客</td>
+      <td>外向けの体験イベント。当日 → 専用LINE → 個別相談 → 契約の集客ファネル。</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size:13px;color:var(--muted);">※ 日程・台本・運営フローは <code>CREATOR'ZZ/イベント/</code> 配下の各ドキュメントが正。</p>
+
+<!-- 10 -->
+<h2><span class="num">10</span>約束すること / 約束しないこと</h2>
+
+<div class="promise-grid">
+  <div class="promise">
+    <h4>✅ 約束していること</h4>
+    <ul>
+      <li>体系的カリキュラム（Phase 0〜6）の提供</li>
+      <li>現役プロによる課題添削（マーケ × デザイン2軸）</li>
+      <li>3スキル（クライアントワーク／AI映像／ショート）を実戦レベルまで</li>
+      <li>卒業後の実案件挑戦権（Phase 5 クリア時）</li>
+      <li>契約条件に基づく全額返金保証</li>
+    </ul>
+  </div>
+  <div class="nopromise">
+    <h4>🚫 約束しないこと</h4>
+    <ul>
+      <li>収入額・案件獲得・学習成果の保証</li>
+      <li>「誰でも必ず」「絶対」「No.1」などの断定</li>
+      <li>契約にない割引・返金・特典の口約束</li>
+      <li>Phase 6 ディレクションの実践成果（座学のみ）</li>
+    </ul>
+  </div>
+</div>
+
+<p style="font-size:13px;color:var(--muted);">学習成果は個人差があり、成果や収入を保証するものではありません。価格・期間・返金条件は<strong>契約書・特商法表記が常に正</strong>です。</p>
+
+<!-- 11 -->
+<h2><span class="num">11</span>いま抱えている課題（社内現状）</h2>
+
+<p>事業はまだ立ち上げ・改善フェーズ。新メンバーには、きれいな部分だけでなく<strong>「いま何が詰まっているか」</strong>を共有します。自分の領域でここに刺さりに行けると一気に貢献できます。</p>
+
+<table>
+  <thead><tr><th>領域</th><th>いまの課題</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>LP・集客導線</strong></td>
+      <td>LP公開が他の業務の<strong>クリティカルパス</strong>になっており、ここが止まると広告・LINE・営業まで連鎖して止まる。最優先で動かしている。</td>
+    </tr>
+    <tr>
+      <td><strong>広告</strong></td>
+      <td>LP広告が母数最大なのに成約率が伸び悩み、Instagramは成約ゼロ。<strong>クリエイティブの全面見直し</strong>と、高効率チャネル（YouTube／Note 等）への予算シフト中。</td>
+    </tr>
+    <tr>
+      <td><strong>営業</strong></td>
+      <td>担当者間で成約率にばらつき大。<strong>菅野さんの鉄板トーク</strong>を新メンバーへ展開、クロージング前の家族同意・与信ヒアリングを標準化中。</td>
+    </tr>
+    <tr>
+      <td><strong>カリキュラム</strong></td>
+      <td>Phase 0〜6 の骨格は確定したが、<strong>各Phaseの教材・ワーク・採点ルーブリック</strong>はこれから具体化。Sora2 が使えない前提での代替ツール選定も並行。</td>
+    </tr>
+    <tr>
+      <td><strong>オンボーディング</strong></td>
+      <td>入会直後の<strong>「最初に何をするか」</strong>1枚資料／マインドセット動画／FAQ拡充（100問規模）／離脱防止導線が未整備。</td>
+    </tr>
+    <tr>
+      <td><strong>講師・マネ・CS 体制</strong></td>
+      <td>講師の動き方・マネの役割定義・緊急時フローの<strong>明文化</strong>が追いついていない。Q&A配布・事前説明会も未実施。</td>
+    </tr>
+    <tr>
+      <td><strong>契約・法務</strong></td>
+      <td>特商法・景品表示・個人情報の適合確認、返金・保証・責任範囲の表現整備が進行中。LP／営業トークの整合チェックも継続課題。</td>
+    </tr>
+    <tr>
+      <td><strong>イベント運用</strong></td>
+      <td>入学式・コンペ・勉強会を回せる<strong>人員と進行設計</strong>がまだ薄い。台本・リハ・役割分担を整える必要あり。</td>
+    </tr>
+  </tbody>
+</table>
+
+<p style="font-size:13px;color:var(--muted);">※ 詳細・優先度・担当は <code>CREATOR'ZZ/タスク管理/master_task_list.md</code> を参照。</p>
+
+<!-- 12 -->
+<h2><span class="num">12</span>新メンバーがまず押さえるべき7つ</h2>
+<ol>
+  <li><strong>定義</strong>：いい映像 ＝ 視聴者の<strong>行動を変える映像</strong>（綺麗な映像 ≠ 稼げる）</li>
+  <li><strong>2本の背骨</strong>：①構成力（コピーの映像化） ②目利き</li>
+  <li><strong>最重要原則</strong>：再現性 ―「考えるな、これ通りにやれ」</li>
+  <li><strong>A→B</strong>：編集経験あり → 3スキル（クライアントワーク／AI映像／ショート）保有</li>
+  <li><strong>カリキュラム</strong>：Phase 0〜6 全76項目。最初の約1ヶ月はAIに触らせない</li>
+  <li><strong>入学式</strong>：毎週 月曜（アンケート締切は数日前）</li>
+  <li><strong>赤線</strong>：収入・成果の保証、契約外の口約束、断定表現はNG</li>
+</ol>
+
+<footer>
+  CREATOR'ZZ 社内オンボーディング資料<br>
+  詳細は契約書・特商法表記・各運用ドキュメントが正。
+</footer>
+
+</div>
+</body>
+</html>
